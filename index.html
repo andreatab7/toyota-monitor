@@ -49,17 +49,31 @@
       padding: 16px;
       margin-bottom: 14px;
     }
-    .field { margin-bottom: 12px; }
+    .field {
+  margin-bottom: 12px;
+  min-width: 0;
+}
     .field label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
     .field input {
-      width: 100%;
-      padding: 12px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: #0b1220;
-      color: var(--text);
-      font-size: 16px;
-    }
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #0b1220;
+  color: var(--text);
+  font-size: 16px;
+  -webkit-appearance: none;
+  appearance: none;
+}
+input[type="date"] {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-height: 46px;
+  text-align: left;
+}
     .preview-liters {
       font-size: 14px;
       color: var(--accent);
